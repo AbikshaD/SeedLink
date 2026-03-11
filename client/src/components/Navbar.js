@@ -33,6 +33,7 @@ export default function Navbar() {
           <Link to="/" className={location.pathname === '/' ? 'active' : ''}>Home</Link>
           <Link to="/how-it-works">How it Works</Link>
           {user && <Link to={dashboardLink}>Dashboard</Link>}
+          {user?.role === 'farmer' && <Link to="/farmer/crop-recommendation">Crop Advisor</Link>}
           {!user ? (
             <>
               <Link to="/login" className="nav-btn-outline">Login</Link>

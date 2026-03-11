@@ -15,6 +15,7 @@ import ConfirmationPage from './pages/ConfirmationPage';
 import HowItWorksPage from './pages/HowItWorksPage';
 
 import FarmerDashboard from './pages/farmer/FarmerDashboard';
+import CropRecommendationPage from './pages/farmer/CropRecommendationPage';
 import NurseryDashboard from './pages/nursery/NurseryDashboard';
 import NurseryOrders from './pages/nursery/NurseryOrders';
 import NurseryInventory from './pages/nursery/NurseryInventory';
@@ -44,6 +45,7 @@ function AppRoutes() {
         <Route path="/book" element={<ProtectedRoute role="farmer"><BookingFormPage /></ProtectedRoute>} />
         <Route path="/confirmation" element={<ProtectedRoute role="farmer"><ConfirmationPage /></ProtectedRoute>} />
         <Route path="/farmer/dashboard" element={<ProtectedRoute role="farmer"><FarmerDashboard /></ProtectedRoute>} />
+        <Route path="/farmer/crop-recommendation" element={<ProtectedRoute role="farmer"><CropRecommendationPage /></ProtectedRoute>} />
 
         {/* Nursery flow — protected */}
         <Route path="/nursery-dashboard" element={<ProtectedRoute role="nursery"><NurseryDashboard /></ProtectedRoute>} />

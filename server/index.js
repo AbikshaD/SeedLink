@@ -11,6 +11,7 @@ app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/seedlings', require('./routes/seedlingRoutes'));
 app.use('/api/nurseries', require('./routes/nurseryRoutes'));
 app.use('/api/bookings', require('./routes/bookingRoutes'));
+app.use('/api/recommendations', require('./routes/recommendationRoutes'));
 
 app.get('/', (req, res) => res.json({ message: 'SeedLink API running' }));
 
