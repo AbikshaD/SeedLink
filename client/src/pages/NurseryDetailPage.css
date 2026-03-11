@@ -1,0 +1,63 @@
+.ndetail-page { padding: 32px 0 64px; min-height: calc(100vh - 64px); }
+
+.nd-hero {
+  display: flex; gap: 24px; align-items: flex-start;
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 28px; margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+.nd-avatar {
+  width: 80px; height: 80px; border-radius: 18px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--green-deep), var(--green-light));
+  color: white; font-family: var(--font-display); font-size: 38px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.nd-hero-content { flex: 1; }
+.nd-name-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+.nd-name { font-family: var(--font-display); font-size: 28px; font-weight: 800; color: var(--green-deep); }
+.verified-badge-lg { background: var(--green-pale); color: var(--green-main); font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 12px; border: 1px solid var(--green-pale2); }
+.nd-owner { font-size: 14px; color: var(--text-muted); margin-bottom: 6px; }
+.nd-rating-row { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; }
+.nd-rating-num { font-weight: 700; font-size: 16px; }
+.nd-reviews { font-size: 13px; color: var(--text-muted); }
+.nd-desc { font-size: 15px; color: var(--text-secondary); line-height: 1.6; }
+
+.nd-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 20px; }
+
+.nd-info-card, .nd-stock-card { padding: 24px; }
+
+.nd-card-title {
+  font-family: var(--font-display); font-size: 18px; font-weight: 700;
+  color: var(--green-deep); margin-bottom: 18px;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+
+.nd-info-list { display: flex; flex-direction: column; gap: 12px; }
+.nd-info-row { display: flex; flex-direction: column; gap: 2px; }
+.nd-info-label { font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.4px; }
+.nd-info-row span:last-child { font-size: 15px; color: var(--text-primary); }
+
+.stock-badge { font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 10px; }
+.stock-in { background: var(--green-pale); color: var(--green-main); }
+.stock-pre { background: var(--sky-light); color: #0d5f85; }
+
+.nd-price-big {
+  font-family: var(--font-display); font-size: 42px; font-weight: 800;
+  color: var(--green-main); line-height: 1; margin-bottom: 20px;
+}
+.nd-price-big span { font-size: 16px; color: var(--text-secondary); font-weight: 400; margin-left: 4px; }
+
+.nd-stock-details { background: var(--off-white); border-radius: var(--radius-sm); padding: 16px; margin-bottom: 16px; }
+.nd-stock-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.nd-stock-row:last-child { border-bottom: none; }
+.nd-stock-row span:first-child { color: var(--text-secondary); }
+.text-sky { color: #0d5f85; }
+.text-amber { color: #8a5a00; }
+
+.nd-booking-type-info { background: var(--green-pale); border-radius: var(--radius-sm); padding: 12px 14px; margin-bottom: 18px; font-size: 14px; color: var(--text-secondary); line-height: 1.5; }
+
+@media (max-width: 768px) {
+  .nd-grid { grid-template-columns: 1fr; }
+  .nd-hero { flex-direction: column; align-items: center; text-align: center; }
+  .nd-name-row, .nd-rating-row { justify-content: center; }
+}

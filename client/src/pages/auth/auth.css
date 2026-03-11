@@ -1,0 +1,37 @@
+.auth-page {
+  min-height: calc(100vh - 64px);
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(160deg, var(--green-pale) 0%, var(--off-white) 100%);
+  padding: 40px 16px;
+}
+.auth-card {
+  background: var(--white); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg); border: 1px solid var(--border);
+  padding: 40px 36px; width: 100%; max-width: 480px;
+  animation: scaleIn 0.4s ease;
+}
+.auth-logo { text-align: center; margin-bottom: 8px; font-size: 36px; }
+.auth-title { font-family: var(--font-display); font-size: 28px; font-weight: 800; color: var(--green-deep); text-align: center; margin-bottom: 4px; }
+.auth-sub { font-size: 14px; color: var(--text-secondary); text-align: center; margin-bottom: 28px; }
+.role-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 24px; }
+.role-tab {
+  padding: 14px 12px; border-radius: var(--radius-md);
+  border: 2px solid var(--border); cursor: pointer;
+  text-align: center; transition: all 0.22s; background: var(--white);
+}
+.role-tab:hover { border-color: var(--green-light); }
+.role-tab.active { border-color: var(--green-main); background: var(--green-pale); }
+.role-tab-icon { font-size: 28px; display: block; margin-bottom: 6px; }
+.role-tab-label { font-size: 14px; font-weight: 700; color: var(--green-deep); display: block; }
+.role-tab-desc { font-size: 11px; color: var(--text-muted); }
+.auth-footer { text-align: center; margin-top: 20px; font-size: 14px; color: var(--text-secondary); }
+.auth-footer a { color: var(--green-main); font-weight: 600; }
+.auth-error {
+  background: #fde8e8; border: 1px solid #f5c0c0;
+  border-radius: var(--radius-sm); padding: 10px 14px;
+  font-size: 13px; color: #8a1b1b; margin-bottom: 16px;
+}
+
+@media (max-width: 480px) {
+  .auth-card { padding: 28px 20px; }
+}

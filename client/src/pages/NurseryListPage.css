@@ -1,0 +1,98 @@
+.nlist-page { padding: 32px 0 64px; min-height: calc(100vh - 64px); }
+
+.nlist-header { margin-bottom: 32px; }
+.nlist-chips { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.chip { display: inline-flex; align-items: center; gap: 5px; padding: 5px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+.chip-green { background: var(--green-pale); color: var(--green-deep); border: 1px solid var(--green-pale2); }
+.chip-sky { background: var(--sky-light); color: #0d5f85; }
+.chip-amber { background: var(--amber-light); color: #8a5a00; }
+
+.nlist-title { font-family: var(--font-display); font-size: 28px; font-weight: 800; color: var(--green-deep); margin-bottom: 6px; }
+.nlist-sub { font-size: 15px; color: var(--text-secondary); }
+
+.nlist-empty { text-align: center; padding: 64px 24px; }
+.empty-icon { font-size: 64px; margin-bottom: 16px; }
+.nlist-empty h3 { font-family: var(--font-display); font-size: 24px; color: var(--green-deep); margin-bottom: 8px; }
+.nlist-empty p { color: var(--text-secondary); margin-bottom: 24px; }
+
+.nlist-grid { display: flex; flex-direction: column; gap: 16px; }
+
+.nursery-card {
+  background: var(--white); border: 1.5px solid var(--border);
+  border-radius: var(--radius-md); padding: 22px;
+  cursor: pointer; text-align: left; width: 100%;
+  transition: all 0.25s ease; animation: fadeUp 0.45s ease both;
+}
+.nursery-card:hover {
+  border-color: var(--green-main); box-shadow: var(--shadow-md);
+  transform: translateX(4px);
+}
+
+.nc-top { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+.nc-avatar {
+  width: 50px; height: 50px; border-radius: 12px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--green-main), var(--green-light));
+  color: white; font-family: var(--font-display); font-size: 24px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.nc-meta { flex: 1; min-width: 0; }
+.nc-name-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 2px; }
+.nc-name { font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--green-deep); }
+.verified-badge { background: #e8f5ee; color: var(--green-main); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; }
+.nc-owner { font-size: 13px; color: var(--text-muted); margin-bottom: 4px; }
+.nc-rating { display: flex; align-items: center; gap: 5px; }
+.stars { letter-spacing: -1px; font-size: 14px; }
+.nc-rating-num { font-weight: 700; font-size: 14px; color: var(--text-primary); }
+.nc-reviews { font-size: 13px; color: var(--text-muted); }
+
+.nc-desc { font-size: 14px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 12px; }
+
+.nc-info-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+.nc-info-item { font-size: 13px; color: var(--text-secondary); }
+
+.nc-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.nc-price-block { display: flex; align-items: center; gap: 8px; }
+.nc-price { font-family: var(--font-display); font-size: 20px; font-weight: 700; color: var(--green-main); }
+.nc-dist-row { display: flex; align-items: center; gap: 8px; }
+.nc-dist { font-size: 14px; color: var(--text-secondary); font-weight: 500; }
+.nearest-tag { background: #e8f5ee; color: var(--green-main); font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 10px; }
+
+.nc-cta {
+  font-size: 14px; font-weight: 600; color: var(--green-main);
+  display: flex; align-items: center; gap: 6px;
+  padding-top: 12px; border-top: 1px solid var(--border);
+  transition: gap 0.2s;
+}
+.nursery-card:hover .nc-cta { gap: 10px; }
+
+@media (max-width: 640px) {
+  .nc-top { flex-direction: row; }
+  .nc-bottom { flex-direction: column; align-items: flex-start; }
+}
+
+.gps-banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 16px; border-radius: var(--radius-sm); margin-bottom: 20px;
+  font-size: 13px; font-weight: 500; flex-wrap: wrap;
+}
+.gps-active { background: var(--green-pale); border: 1px solid var(--green-pale2); color: var(--green-deep); }
+.gps-inactive { background: var(--amber-light); border: 1px solid #f5dba0; color: #8a5a00; }
+.gps-btn { padding: 6px 14px; background: var(--amber); color: white; border: none; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; }
+.gps-btn:disabled { opacity: 0.6; }
+.nc-rank {
+  width: 28px; height: 28px; border-radius: 50%; background: var(--green-pale);
+  color: var(--green-main); font-size: 13px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  align-self: center;
+}
+.nursery-card { display: flex; gap: 12px; align-items: flex-start; }
+.nc-body { flex: 1; }
+.nc-transport-costs {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  background: var(--off-white); border-radius: 8px; padding: 8px 12px;
+  margin-bottom: 10px; font-size: 12px;
+}
+.tc-label { color: var(--text-muted); font-weight: 600; }
+.tc-item { font-weight: 700; color: var(--text-secondary); padding: 2px 8px; background: var(--white); border-radius: 6px; border: 1px solid var(--border); }
+.tc-cheapest { color: var(--green-main); border-color: var(--green-pale2); }
+.tc-free { color: #0d5f85; border-color: var(--sky-light); }
